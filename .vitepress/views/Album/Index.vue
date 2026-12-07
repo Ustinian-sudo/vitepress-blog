@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
-import LittleCard from './LittleCard.vue'
+import LittleCard from '@/components/Photo/LittleCard.vue'
 
 const activeTab = ref<number>(0)
 const tabWidths = ref<number[]>([])

@@ -12,3 +12,16 @@ interface NavData {
 	title: string
 	children: NavLink[]
 }
+
+interface NavLink {
+	icon?: string | { svg: string }
+	title: string
+	desc?: string
+	link: string
+}
+
+interface NavHeader {
+	level: number
+	link?: string
+	title?: string
+}

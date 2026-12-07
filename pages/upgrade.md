@@ -1,5 +1,5 @@
 <script setup>
-import Upgrade from '@/components/Upgrade/Index.vue'
+import Upgrade from '@views/Upgrade/Index.vue'
 </script>
 
 <Upgrade />

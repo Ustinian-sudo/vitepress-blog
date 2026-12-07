@@ -3,7 +3,7 @@ layout: page
 ---
 
 <script setup>
-import Album from '@/components/Life/Photo/Album.vue'
+import Album from '@views/Album/Index.vue'
 </script>
 
 <Album />

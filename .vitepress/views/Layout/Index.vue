@@ -1,12 +1,12 @@
 <script lang="ts" setup>
 import DefaultTheme from 'vitepress/theme'
-import HomeHero from './HomeHero.vue'
-import CopyWright from './CopyWright.vue'
-// import Comments from './Comments.vue'
-import Bubble from '../Animation/Bubble.vue'
-import Page from './Page.vue'
-import Category from './Category.vue'
-import Title from './Title.vue'
+import HomeHero from '@/components/Layout/HomeHero.vue'
+import CopyWright from '@/components/Layout/CopyWright.vue'
+// import Comments from '@/components/Layout/Comments.vue'
+import Bubble from '@/components/Animation/Bubble.vue'
+import Page from '@/components/Layout/Page.vue'
+import Category from '@/components/Layout/Category.vue'
+import Title from '@/components/Layout/Title.vue'
 const { Layout } = DefaultTheme
 const back = () => {
     history.back()
@@ -16,7 +16,7 @@ const back = () => {
     <Layout>
         <template #doc-before>
             <Title />
-            <Category /> 
+            <Category />
         </template>
         <template #doc-after>
             <div>

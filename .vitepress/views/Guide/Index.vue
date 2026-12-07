@@ -1,6 +1,6 @@
 <script lang="ts" setup>
-import Category from './Category.vue'
-import Nav from './Nav.vue'
+import Category from '@/components/Guide/Category.vue'
+import Nav from '@/components/Guide/Nav.vue'
 // import 
 
 </script>

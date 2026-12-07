@@ -1,12 +1,6 @@
 <script lang="ts" setup>
 import { ref } from 'vue'
-import { NAV_HEADERS } from './data'
-
-type NavHeader = {
-    level: Number
-    link?: string
-    title?: string
-}
+import { NAV_HEADERS } from '@/data/guide'
 
 const headers: NavHeader[] = NAV_HEADERS
 

@@ -3,7 +3,7 @@ layout: page
 ---
 
 <script lang='ts' setup>
-import Inbox from '@/components/Index/Inbox.vue'
+import Inbox from '@views/Inbox/Index.vue'
 </script>
 
 <Inbox />

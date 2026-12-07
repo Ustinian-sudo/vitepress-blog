@@ -3,7 +3,7 @@ layout: page
 ---
 
 <script setup>
-import Sort from '@/components/Index/Sort.vue';
+import Sort from '@views/Sort/Index.vue';
 </script>
 
 <Sort/>

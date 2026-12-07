@@ -1,14 +1,7 @@
 <script lang="ts" setup>
 import NavItem from './NavItem.vue';
 import { slugify } from '@mdit-vue/shared';
-import { NAV_DATA } from './data';
-
-type Nav = {
-    icon?: string | { svg: string };
-    title: string;
-    desc?: string;
-    link: string;
-}
+import { NAV_DATA } from '@/data/guide';
 
 </script>
 
@@ -60,6 +53,7 @@ type Nav = {
         grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     }
 }
+
 // @media (min-width: 768px) {
 //     .nav-item {
 //         grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));

@@ -326,12 +326,6 @@ export const NAV_DATA: NavData[] = [
 	// },
 ]
 
-interface NavHeader {
-	level: Number
-	link?: string
-	title?: string
-}
-
 export const NAV_HEADERS: NavHeader[] = getHeaders(NAV_DATA)
 
 function getHeaders(arr: NavData[]) {

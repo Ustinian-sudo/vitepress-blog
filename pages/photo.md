@@ -3,7 +3,7 @@ layout: page
 ---
 
 <script setup>
-import Photo from '@/components/Life/Photo/Index.vue'
+import Photo from '@views/Photo/Index.vue'
 </script>
 
 <Photo></Photo>

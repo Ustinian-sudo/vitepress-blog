@@ -1,20 +1,12 @@
 <script lang="ts" setup>
 import { computed, ref } from 'vue';
-// import type { NavLink } from './types';
 import { slugify } from '@mdit-vue/shared';
 
-type Nav = {
-    icon?: string | { svg: string };
-    title: string;
-    desc?: string;
-    link: string;
-}
-
 const props = defineProps<{
-    icon?: Nav['icon'];
-    title: Nav['title'];
-    desc?: Nav['desc'];
-    link?: Nav['desc'];
+    icon?: NavLink['icon'];
+    title: NavLink['title'];
+    desc?: NavLink['desc'];
+    link?: NavLink['link'];
 }>();
 
 const formatTitle = computed(() => {

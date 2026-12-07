@@ -6,8 +6,7 @@ import './styles/default.scss'
 import ElementPlus from 'element-plus'
 import 'element-plus/dist/index.css'
 
-// iconfont
-import '../../public/font/iconfont.js'
+// iconfont（脚本需在浏览器端运行，已在 config.ts 的 head 中引入）
 import '../../public/font/iconfont.css'
 
 // 自定义全局组件
@@ -16,18 +15,18 @@ import '../../public/font/iconfont.css'
 // import Badge from '../components/Tools/Badge.vue';
 
 // 自定义文章布局
-import MyLayout from '../components/Layout/Index.vue'
+import MyLayout from '../views/Layout/Index.vue'
 
 export default {
-	extends: DefaultTheme,
-	Layout: MyLayout,
-	// 注册全局组件
-	//@ts-ignore
-	enhanceApp({ app, router, siteData }) {
-		// register global components
-		app.use(ElementPlus)
-		// app.component('Bubble', Bubble);
-		// app.component('Archives', Archives);
-		// app.component('Badge', Badge);
-	}
+    extends: DefaultTheme,
+    Layout: MyLayout,
+    // 注册全局组件
+    //@ts-ignore
+    enhanceApp({ app, router, siteData }) {
+        // register global components
+        app.use(ElementPlus)
+        // app.component('Bubble', Bubble);
+        // app.component('Archives', Archives);
+        // app.component('Badge', Badge);
+    }
 }

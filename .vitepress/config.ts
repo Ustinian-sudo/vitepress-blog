@@ -13,6 +13,7 @@ async function config() {
 		description: 'Ustinian的个人博客', //mate标签description，多用于搜索引擎抓取摘要
 		head: [
 			['link', { rel: 'icon', type: 'image/svg+xml', href: '/avatar.png' }],
+			['script', { src: '/font/iconfont.js' }]
 			// [
 			// 	// 'link',
 			// 	// {
@@ -79,6 +80,7 @@ async function config() {
 			resolve: {
 				alias: {
 					'@': path.resolve(__dirname, './'),
+					'@views': path.resolve(__dirname, './views'),
 					'~': path.resolve(__dirname, '../public')
 				}
 			}

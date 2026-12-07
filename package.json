@@ -1,12 +1,15 @@
 {
 	"name": "vitepress-starter",
 	"version": "1.0.0",
-	"description": "my blod",
+	"description": "my blog",
 	"main": "index.js",
 	"type": "module",
 	"config": {
 		"commitizen": {
 			"path": "node_modules/cz-customizable"
+		},
+		"cz-customizable": {
+			"config": "./.cz-config.cjs"
 		}
 	},
 	"scripts": {
@@ -17,7 +20,7 @@
 	"author": "ustinian",
 	"license": "ISC",
 	"devDependencies": {
-		"vitepress": "^1.0.0-rc.44",
+		"vitepress": "^1.6.4",
 		"vue": "^3.2.40"
 	},
 	"dependencies": {

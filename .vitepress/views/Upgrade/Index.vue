@@ -1,6 +1,6 @@
 <script lang="ts" setup>
-import Badge from './Badge.vue';
-import { LOG_INFO } from './data';
+import Badge from '@/components/Upgrade/Badge.vue';
+import { LOG_INFO } from '@/data/upgrade';
 </script>
 
 <template>
@@ -26,6 +26,7 @@ import { LOG_INFO } from './data';
 .subtitle {
     margin: 8px 0 0;
 }
+
 .version {
     margin: 10px 0;
     color: transparent;

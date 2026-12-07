@@ -3,7 +3,7 @@ layout: page
 ---
 
 <script setup>
-import Archives from '@/components/Index/Archives.vue'
+import Archives from '@views/Archive/Index.vue'
 </script>
 
 <Archives />

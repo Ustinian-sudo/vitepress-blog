@@ -91,7 +91,7 @@
 }
 
 .bubble:nth-child(5) {
-    left: 40%x;
+    left: 40%;
     width: 50px;
     height: 50px;
     animation-duration: 12s;

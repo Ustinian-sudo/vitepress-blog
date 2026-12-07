@@ -22,18 +22,22 @@ import { withBase } from 'vitepress'
 	border-radius: 12px;
 	color: #000000;
 	font-weight: bolder;
-    border: 2px solid #eaeaea;
+	border: 2px solid #eaeaea;
+
 	.container {
 		padding-left: 1rem;
 		padding-right: 1rem;
+
 		.title {
 			display: flex;
 			align-items: center;
+
 			p {
-                font-size: 14px;
+				font-size: 14px;
 				margin-left: 0.3rem;
 			}
 		}
+
 		// display: flex;
 		// flex-direction: column;
 		// align-items: center;

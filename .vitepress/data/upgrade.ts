@@ -14,16 +14,23 @@
 
 export const LOG_INFO = [
 	{
+		date: '2026/12/7',
+		version: '1.0.1',
+		desc: [
+			{
+				type: 'Refactored',
+				content: ['· 重构了整个项目的代码结构，优化了代码质量']
+			}
+		]
+	},
+	{
 		date: '2024/07/10',
 		version: '1.0.0-beta.5',
 		desc: [
 			{
 				type: 'Refactored',
 				content: ['· 优化页面字体样式，原有字体粗细不明显，无法突出重点']
-			},
-            {
-                
-            }
+			}
 		]
 	},
 	{

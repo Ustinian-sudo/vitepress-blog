@@ -1,7 +1,7 @@
 <script lang="ts" name="Bubble" setup></script>
 
 <template>
-    <!-- <div class="kuang"> -->
+    <div class="bubble-wrap">
         <div class="bubble"></div>
         <div class="bubble"></div>
         <div class="bubble"></div>
@@ -17,44 +17,42 @@
         <div class="bubble"></div>
         <div class="bubble"></div>
         <div class="bubble"></div>
-        <div class="bubble"></div>
-    <!-- </div> -->
+    </div>
 </template>
 
 <style lang="scss">
-.kuang {
+.bubble-wrap {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
     z-index: -10;
 }
 
 .bubble {
     position: absolute;
+    bottom: -100px;
     border-radius: 50%;
     border: 2px solid #fff;
     box-shadow: inset 0 0 8px #383838;
     animation: flutter 10s infinite;
     opacity: 0;
+    will-change: transform;
 }
 
 @keyframes flutter {
     0% {
-        transform: translateX(0);
-        bottom: -100px;
+        transform: translate3d(0, 0, 0);
         opacity: 1;
     }
 
     50% {
-        transform: translateX(100px);
+        transform: translate3d(100px, -50vh, 0);
         opacity: 0.5;
     }
 
     100% {
-        transform: translateX(0px);
-        bottom: 100%;
+        transform: translate3d(0, -100vh, 0);
         opacity: 0;
     }
 }
